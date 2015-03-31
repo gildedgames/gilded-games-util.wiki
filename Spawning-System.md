@@ -115,7 +115,7 @@ Basically, this is just a list of constants. `areaSize()` is the amount of chunk
 
 # Technicalities
 How the system works. Not relevant if you just want to use it or don't understand the terms in here. 
-## General algorithm
+
 The system updates the areas around the players. When the area needs to respawn according to `updatesBetweenRespawn()`. 
 * Create a new Random with seed: area coordinates + world seed. This ensures that an area always has the same distribution of enemies which can help immerse the player.
 * Get the goal amount of entities for an area, by using a sample from a gaussian distribution using `averageAmountOfEntities()` as its average and `amountOfAreaDeviation` for the deviation. This ensures maximum control and (almost) no extremes.
