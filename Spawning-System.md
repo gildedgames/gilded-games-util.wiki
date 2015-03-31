@@ -37,7 +37,7 @@ animals.registerSpawnCondition(new SpawnCondition()
 			@Override
 			public boolean canSpawn(int areaSize, ScheduledSpawn scheduledSpawn, Entity entity)
 			{
-                                 return entity.world.isDaytime();
+				return entity.world.isDaytime();
 			}
 		});
 ```
