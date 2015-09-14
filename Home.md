@@ -30,7 +30,7 @@ Gilded Games util is a collection of small libraries by Gilded Games that can he
 * **Main Menu System**
 * **Popup Notifications**
 * **Universe System**
- * Allows developers to separate highly incompatible gameplay mechanics within isolated "Universes"
+ * Allows developers to separate highly incompatible gameplay mechanics within isolated "Universes".
  * Players can switch their current Universe at any time during the game.
  * Default Universe is the generic Minecraft Universe.
 
