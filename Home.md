@@ -33,8 +33,4 @@ Gilded Games util is a collection of small libraries by Gilded Games that can he
  * Allows developers to separate highly incompatible gameplay mechanics within isolated "Universes".
  * Players can switch their current Universe at any time during the game through a "Universe Hopper" tab in the inventory screen.
  * Default Universe is the generic Minecraft Universe.
-
-Planned: 
-
-* Cloud network (shows all active servers of your mod)
-* Easy to use AI systems, of which Hierarchical Finite State Machines and Fuzzy Logic programming
+* **Cloud Network**
