@@ -16,7 +16,7 @@ Gilded Games util is a collection of small libraries by Gilded Games that can he
  * Further abstraction from the Minecraft codebase, making refactoring and porting easier.
 * **Customized Tabs**
  * Enables you to extend existing GUI functionality without editing Minecraft's design.
- * Modular design prevents conflicts when several mods attempt to implement tabs in the same area.
+ * Modular design prevents design conflicts when several mods attempt to implement new functionality in one area.
 * **Improved GUI Library**
  * An entirely separate system from Minecraft's default GUIs.
  * Written to overcome the reoccurring challenges and hurdles of designing GUIs in Minecraft.
