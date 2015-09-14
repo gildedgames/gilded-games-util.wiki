@@ -9,7 +9,7 @@ Gilded Games Util is a collection of small libraries design by Gilded Games to h
  * Allows developers to create group-oriented gameplay.
  * Has a default Party group type for general purposes.
  * Supports further customized group types for other use cases.
-* **Improved Mob Spawning**
+* **[Improved Mob Spawning](https://github.com/gildedgames/gilded-games-util/wiki/Spawning-System)**
  * Including granular control.
 * **World Hooks**
  * Can implement extended functionality for the default World class.
