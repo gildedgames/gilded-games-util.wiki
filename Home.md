@@ -2,7 +2,7 @@
 
 Gilded Games Util is a collection of small libraries design by Gilded Games to help your Minecraft mod flourish. All components are focused on having maximum flexibility, ease of use and compatibility. You can remove a lot of boilerplate code and focus on what makes your mod special: the content. Many of these are used our own project, The Aether II. The library currently offers the following components (of which some are still work in progress):
 
-* **Player Hooks**
+* **[Player Hooks](https://github.com/gildedgames/gilded-games-util/wiki/Player-Hooks)**
  * Allows for extended functionality of the EntityPlayer class.
  * More control over customized player data and the effects they have on gameplay.
 * **Player Groups**
