@@ -12,6 +12,7 @@ Gilded Games util is a collection of small libraries by Gilded Games that can he
 * **Improved Mob Spawning**
  * Including granular control.
 * **World Hooks**
+ * Can implement extended functionality for the default World class.
  * Further abstraction from the Minecraft codebase, making refactoring and porting easier.
 * **Customized Tabs**
  * Enables you to extend existing GUI functionality without editing Minecraft's design.
