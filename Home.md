@@ -22,11 +22,11 @@ Gilded Games util is a collection of small libraries by Gilded Games that can he
  * Written to overcome the reoccurring challenges and hurdles of designing GUIs in Minecraft.
  * Multi-layered with UI elements, the GuiFrame structure allows for component-styled design.
  * Highly flexible with interchangeable functionality, due to the support of decorated elements and event-based programming.
-* **IO**
+* **Improved IO Library**
  * Another alternative system from Minecraft's own IO solution
  * Highly modular, supporting 99% of existing IO implementations (while maintaining the system's added benefits)
  * Has a default implementation for NBTTagCompound
-* **Area instancing system**
+* **Area Instances**
 * **Main Menu System**
 * **Popup Notifications**
 * **Universe System**
